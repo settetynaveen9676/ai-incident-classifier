@@ -1,0 +1,31 @@
+incident,category,priority
+Unable to connect to server,Network,High
+Internet connection is slow,Network,Low
+Network connection dropped,Network,Medium
+DNS resolution failed,Network,High
+VPN connection unavailable,Network,Medium
+Router stopped responding,Network,High
+Application crashed unexpectedly,Software,High
+Software installation failed,Software,Medium
+Application running slowly,Software,Low
+Unexpected application error,Software,Medium
+Software update failed,Software,Medium
+Application not responding,Software,High
+Hard disk failure,Hardware,High
+Keyboard not working,Hardware,Low
+Monitor display flickering,Hardware,Low
+CPU overheating,Hardware,High
+Memory allocation failure,Hardware,High
+Printer not responding,Hardware,Medium
+Unauthorized login detected,Security,High
+Malware detected on system,Security,High
+Suspicious email received,Security,Medium
+Password expired,Security,Low
+Firewall blocking connection,Security,Medium
+Security certificate expired,Security,Medium
+Database connection failed,Database,High
+SQL query execution failed,Database,Medium
+Database running slowly,Database,Medium
+Database storage full,Database,High
+Backup completed with warning,Database,Low
+Database replication failed,Database,High
